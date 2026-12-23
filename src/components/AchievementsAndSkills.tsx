@@ -10,7 +10,7 @@ import {
 import { CREDENTIALS, PROFILE, SKILL_GROUPS } from '../data/portfolioData';
 import { IconFrame, SealIcon } from './PremiumIcons';
 
-const SKILL_ICONS = [Code2, ShieldCheck, Server, Database, Brain];
+const SKILL_ICONS = [Code2, Server, Database, Brain, ShieldCheck];
 
 export function AchievementsAndSkills() {
   return (

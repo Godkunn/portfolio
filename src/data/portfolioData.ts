@@ -2,10 +2,10 @@ import type { IconTone } from '../components/PremiumIcons';
 
 export type ProjectCategory =
   | 'All'
-  | 'AI & Agents'
-  | 'Security & Crypto'
-  | 'Backend & Full-Stack'
-  | 'ML & Research';
+  | 'Full-Stack'
+  | 'AI & ML'
+  | 'Security'
+  | 'Automation & CI/CD';
 
 export interface ProjectArchNode {
   id: string;
@@ -89,15 +89,15 @@ export const PROFILE = {
   name: 'Ayush Chaudhary',
   handle: 'GodKun',
   githubUsername: 'Godkunn',
-  role: 'Backend Systems, AppSec & Guarded AI Engineer',
+  role: 'B.Tech Student · NIT Agartala',
   institution: 'National Institute of Technology (NIT) Agartala',
   degree: 'B.Tech in Electrical Engineering',
   period: '2024 – 2028 (Expected)',
   cgpa: '8.08 / 10',
   location: 'Agartala, India',
-  availability: 'Open to Software & AI Security Internships',
+  availability: 'Open to Internships & Collaborations',
   email: 'godayush7189@gmail.com',
-  bio: 'Electrical Engineering junior at NIT Agartala. I work on FastAPI backends, AES-256 encrypted storage, and guarded AI agents. Contributor to AI-on-Demand and Gradio.',
+  bio: 'Pre-final year B.Tech student at NIT Agartala (2024–2028). I build full-stack web and mobile apps, backend APIs, AI/ML pipelines, security tooling, and CI/CD automation — and contribute to open-source projects including AI-on-Demand and Gradio.',
   links: {
     github: 'https://github.com/Godkunn',
     linkedin: 'https://www.linkedin.com/in/ayushhchaudharyy/',
@@ -160,7 +160,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Aug 2026',
     tone: 'amber',
     tagline: 'Mobile-to-desktop AI execution agent with strict schema validation, action guardrails, and Cloudflare Tunnel streaming.',
-    categories: ['AI & Agents', 'Security & Crypto'],
+    categories: ['AI & ML', 'Security', 'Automation & CI/CD'],
     featured: true,
     repoUrl: 'https://github.com/Godkunn/ARTHER-CONTROL',
     metrics: [
@@ -205,7 +205,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Sep 2026',
     tone: 'amber',
     tagline: 'Enterprise Generative Engine Optimization audit marketplace compliant with agentskills.io, SSRF guard, and 512-domain benchmark.',
-    categories: ['AI & Agents', 'Security & Crypto', 'Backend & Full-Stack'],
+    categories: ['AI & ML', 'Security', 'Full-Stack', 'Automation & CI/CD'],
     featured: true,
     repoUrl: 'https://github.com/Godkunn/ADOBE-PS-Round4',
     extraUrl: { label: 'agentskills.io Spec', url: 'https://agentskills.io' },
@@ -250,7 +250,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Jul 2025',
     tone: 'emerald',
     tagline: 'Authenticated encrypted file-storage system using AES-256 (EAX mode), PBKDF2 derivation, and zero plaintext on disk.',
-    categories: ['Security & Crypto', 'Backend & Full-Stack'],
+    categories: ['Security', 'Full-Stack'],
     repoUrl: 'https://github.com/Godkunn/SecureVault',
     metrics: [
       { label: 'Cipher', value: 'AES-256 EAX' },
@@ -293,7 +293,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Jan 2026',
     tone: 'neutral',
     tagline: 'Fault-tolerant campus issue triage platform sustaining sub-100ms p95 API latency with Capacitor Android builds.',
-    categories: ['Backend & Full-Stack'],
+    categories: ['Full-Stack', 'Automation & CI/CD'],
     repoUrl: 'https://github.com/Godkunn/CampusFIX',
     metrics: [
       { label: 'API Latency', value: '<100ms p95' },
@@ -334,7 +334,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Dec 2025',
     tone: 'neutral',
     tagline: 'Compressed a 94%-accurate brain tumor detector by 73% for edge phones, then exposed its ε = 0.05 adversarial flaw.',
-    categories: ['Security & Crypto', 'ML & Research'],
+    categories: ['Security', 'AI & ML'],
     repoUrl: 'https://github.com/Godkunn/NeuroScan-AI-Security',
     metrics: [
       { label: 'Accuracy', value: '94%' },
@@ -377,7 +377,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Feb 2026',
     tone: 'amber',
     tagline: 'End-to-end FLAN-T5 fine-tuning and evaluation pipeline for low-resource Akkadian-to-English machine translation.',
-    categories: ['ML & Research', 'AI & Agents'],
+    categories: ['AI & ML', 'Automation & CI/CD'],
     repoUrl: 'https://github.com/Godkunn/DeepPastChallenge-Akkadian-English-Translation',
     metrics: [
       { label: 'Kaggle Score', value: '33.4' },
@@ -418,7 +418,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Jul 2026',
     tone: 'amber',
     tagline: 'Production-oriented TypeScript ERP architecture for tracking organizational assets and operational lifecycles.',
-    categories: ['Backend & Full-Stack'],
+    categories: ['Full-Stack', 'Automation & CI/CD'],
     repoUrl: 'https://github.com/Godkunn/AssetFlow',
     metrics: [
       { label: 'Language', value: 'TypeScript' },
@@ -457,7 +457,7 @@ export const PROJECTS: ProjectItem[] = [
     date: 'Sep 2025',
     tone: 'neutral',
     tagline: 'Multi-service ocean hazard reporting platform combining regional map UI, backend ingestion, and an NLP service.',
-    categories: ['Backend & Full-Stack', 'AI & Agents'],
+    categories: ['Full-Stack', 'AI & ML'],
     repoUrl: 'https://github.com/Godkunn/Ocean-Watch',
     metrics: [
       { label: 'Event', value: 'SIH Project' },
@@ -761,34 +761,34 @@ export const SKILL_GROUPS: { index: string; title: string; tone: IconTone; items
   },
   {
     index: '02',
-    title: 'Security & Auth',
+    title: 'Web, Mobile & APIs',
+    tone: 'neutral',
+    items: ['React.js', 'Capacitor', 'FastAPI', 'Flask', 'REST APIs', 'WebSockets', 'AsyncIO'],
+  },
+  {
+    index: '03',
+    title: 'DevOps & Automation',
+    tone: 'neutral',
+    items: ['Docker', 'GitHub Actions', 'Pytest', 'Cloudflare Tunnels', 'Git', 'PostgreSQL', 'Redis', 'SQLite', 'MongoDB'],
+  },
+  {
+    index: '04',
+    title: 'AI, ML & Core CS',
+    tone: 'amber',
+    items: ['LLM Tool-Calling', 'Structured Outputs', 'LangGraph', 'PyTorch / FLAN-T5', 'DSA', 'System Design', 'DBMS', 'OS'],
+  },
+  {
+    index: '05',
+    title: 'Security & Testing',
     tone: 'emerald',
     items: [
-      'JWT Authentication',
+      'JWT Auth',
       'AES-256 (EAX / GCM)',
-      'PBKDF2 Derivation',
+      'PBKDF2',
       'Pydantic Validation',
       'SSRF Guards',
       'AI Guardrails',
       'Access Isolation',
     ],
-  },
-  {
-    index: '03',
-    title: 'Backend & APIs',
-    tone: 'neutral',
-    items: ['FastAPI', 'Flask', 'REST APIs', 'WebSockets', 'AsyncIO', 'React.js', 'Capacitor'],
-  },
-  {
-    index: '04',
-    title: 'Data & Infra',
-    tone: 'amber',
-    items: ['PostgreSQL', 'Redis', 'SQLite', 'MongoDB', 'Docker', 'GitHub Actions', 'Pytest', 'Cloudflare Tunnels'],
-  },
-  {
-    index: '05',
-    title: 'AI & Core CS',
-    tone: 'neutral',
-    items: ['LLM Tool-Calling', 'Structured Outputs', 'LangGraph', 'PyTorch / FLAN-T5', 'DSA', 'System Design', 'DBMS', 'OS'],
   },
 ];

@@ -66,7 +66,7 @@ export function Hero({ copiedEmail, onCopyEmail, onOpenResume, onSelectProject }
                 className="font-display font-bold leading-[1.08] text-[2rem] sm:text-5xl lg:text-[3.5rem]"
                 style={{ color: 'var(--ink)' }}
               >
-                Backend systems, application security, and guarded AI agents.
+                Building software across web, AI, security, and automation.
               </h1>
             </div>
 

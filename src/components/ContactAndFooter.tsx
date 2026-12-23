@@ -57,7 +57,7 @@ export function ContactAndFooter({
                 Get in touch
               </h2>
               <p className="text-sm sm:text-base leading-relaxed max-w-lg" style={{ color: 'var(--ink-secondary)' }}>
-                Open to software engineering, backend, application security, and AI systems internships.
+                Open to internships and entry-level opportunities across software engineering, full-stack/backend, AI/ML, security, and DevOps automation.
               </p>
             </div>
 

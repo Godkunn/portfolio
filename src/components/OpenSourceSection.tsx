@@ -37,7 +37,7 @@ export function OpenSourceSection() {
             Open Source Contributions
           </h2>
           <p className="text-sm sm:text-base" style={{ color: 'var(--ink-secondary)' }}>
-            Cross-platform CI fixes, bug patches, and upstream pull requests.
+            CI/CD automation, UI bug fixes, dependency stability, and upstream pull requests.
           </p>
         </div>
 

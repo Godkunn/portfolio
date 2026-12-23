@@ -87,7 +87,7 @@ export function ResumeModal({ open, onClose }: { open: boolean; onClose: () => v
                 <section className="mb-3">
                   <h2 className="text-[11.5px] font-bold border-b border-[#9CA3AF] uppercase tracking-wide mb-1">Summary</h2>
                   <p>
-                    Pre-final year B.Tech student at NIT Agartala specializing in <strong>backend systems, application security, and guarded AI execution workflows</strong>. Experienced in building secure APIs and encrypted storage with <strong>Python, JavaScript (ES6+), FastAPI, PostgreSQL, Docker, JWT authentication, and AES-256 encryption</strong>, alongside open-source CI/CD and automated testing contributions (<strong>AI-on-Demand, Gradio, sktime</strong>).
+                    Pre-final year B.Tech student at NIT Agartala (2024–2028) building across <strong>software engineering, full-stack web &amp; mobile apps, backend APIs, applied AI/ML, application security, and CI/CD automation</strong>. Experienced with Python, JavaScript/TypeScript, FastAPI, React, PostgreSQL, Docker, GitHub Actions, Pytest, JWT, and AES-256 encryption, alongside open-source contributions to <strong>AI-on-Demand, Gradio, and sktime</strong>.
                   </p>
                 </section>
 
