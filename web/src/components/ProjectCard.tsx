@@ -128,7 +128,7 @@ export function ProjectCard({ project, index, wide = false, onOpen }: ProjectCar
           </p>
         </div>
 
-        {/* Metrics Row — wraps cleanly on 320px mini phones instead of truncating */}
+        {/* Metrics Row (wraps cleanly on 320px phones) */}
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-3 gap-y-2 pt-0.5">
           {project.metrics.map((m, mi) => (
             <div key={m.label} className={`min-w-0 ${mi === 2 ? 'col-span-2 sm:col-span-1' : ''}`}>

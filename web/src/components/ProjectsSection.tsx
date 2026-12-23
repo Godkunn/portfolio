@@ -39,7 +39,7 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Pr
               Selected Work
             </h2>
             <p className="text-sm sm:text-base" style={{ color: 'var(--ink-secondary)' }}>
-              Projects spanning full-stack apps, APIs, AI/ML, security, and automation — click any card for situation, task, action, and result details.
+              Projects spanning full-stack apps, APIs, AI/ML, security, and automation. Click any card for situation, task, action, and result details.
             </p>
           </div>
 

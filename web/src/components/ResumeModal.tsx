@@ -43,7 +43,7 @@ export function ResumeModal({ open, onClose }: { open: boolean; onClose: () => v
             <div className="flex items-center justify-between gap-3 px-4 sm:px-5 py-3 hairline-b no-print" style={{ backgroundColor: 'var(--bg-subtle)' }}>
               <div className="min-w-0">
                 <div className="font-display font-bold text-sm truncate" style={{ color: 'var(--ink)' }}>
-                  {PROFILE.name} — Resume
+                  {PROFILE.name} | Resume
                 </div>
                 <div className="text-[11px] truncate" style={{ color: 'var(--ink-muted)' }}>
                   Print or save as PDF
@@ -117,7 +117,7 @@ export function ResumeModal({ open, onClose }: { open: boolean; onClose: () => v
                 <section className="mb-3">
                   <h2 className="text-[11.5px] font-bold border-b border-[#9CA3AF] uppercase tracking-wide mb-1">Experience</h2>
                   <div className="flex justify-between font-bold">
-                    <span>Open Source Contributor — AI-on-Demand (AIoD), Gradio, sktime</span>
+                    <span>Open Source Contributor, AI-on-Demand (AIoD), Gradio, sktime</span>
                     <span>Nov 2025 – Apr 2026</span>
                   </div>
                   <ul className="list-disc pl-4 mt-1 space-y-0.5">
@@ -176,7 +176,7 @@ export function ResumeModal({ open, onClose }: { open: boolean; onClose: () => v
                     <li><strong>Adobe Hackathon 2026:</strong> Advanced to Stage 3 nationally as the sole qualifying team from NIT Agartala.</li>
                     <li><strong>Hackathon Winner:</strong> 2nd Runner-Up out of 50+ teams at GDG IIIT Agartala OpenVerse Hackathon (48-hour sprint).</li>
                     <li><strong>Competitive Programming:</strong> CodeChef 3-Star (Peak: 1660); 362 DSA problems solved across LeetCode (241) and CodeChef (121).</li>
-                    <li><strong>Applied NLP &amp; Fine-Tuning:</strong> Kaggle Deep Past Challenge — FLAN-T5 Akkadian→English translation (33.4 score, Rank #1261).</li>
+                    <li><strong>Applied NLP &amp; Fine-Tuning:</strong> Kaggle Deep Past Challenge: FLAN-T5 Akkadian→English translation (33.4 score, Rank #1261).</li>
                   </ul>
                 </section>
               </article>

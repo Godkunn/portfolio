@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Ayush Chaudhary | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Ayush Chaudhary, B.Tech student at NIT Agartala building software across web, APIs, AI/ML, security, and CI/CD automation."
+    />
+    <meta name="author" content="Ayush Chaudhary" />
+    <meta name="theme-color" content="#0B0D10" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ayush Chaudhary | Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech student at NIT Agartala. Projects across full-stack web &amp; mobile, AI/ML, security, and DevOps/CI automation. Open-source contributor to AI-on-Demand &amp; Gradio."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ayush Chaudhary | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Software engineering, AI/ML, security, and automation projects by Ayush Chaudhary."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ayush-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', saved === 'light' ? '#F6F5F1' : '#0B0D10');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

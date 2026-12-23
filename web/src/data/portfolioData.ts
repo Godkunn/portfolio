@@ -97,7 +97,7 @@ export const PROFILE = {
   location: 'Agartala, India',
   availability: 'Open to Internships & Collaborations',
   email: 'godayush7189@gmail.com',
-  bio: 'Pre-final year B.Tech student at NIT Agartala (2024–2028). I build full-stack web and mobile apps, backend APIs, AI/ML pipelines, security tooling, and CI/CD automation — and contribute to open-source projects including AI-on-Demand and Gradio.',
+  bio: 'Pre-final year B.Tech student at NIT Agartala (2024–2028). I build full-stack web and mobile apps, backend APIs, AI/ML pipelines, security tooling, and CI/CD automation, and contribute to open-source projects including AI-on-Demand and Gradio.',
   links: {
     github: 'https://github.com/Godkunn',
     linkedin: 'https://www.linkedin.com/in/ayushhchaudharyy/',
@@ -602,7 +602,7 @@ export const OPEN_SOURCE_ITEMS: OpenSourcePR[] = [
 
 export const CREDENTIALS: CredentialItem[] = [
   {
-    title: 'Adobe Hackathon 2026 — Stage 3 Qualifier',
+    title: 'Adobe Hackathon 2026: Stage 3 Qualifier',
     issuer: 'Adobe India · National Competition',
     date: '2026',
     metric: 'Sole Team · NIT Agartala',
@@ -613,7 +613,7 @@ export const CREDENTIALS: CredentialItem[] = [
     linkLabel: 'View Project',
   },
   {
-    title: 'OpenVerse Hackathon — 2nd Runner-Up',
+    title: 'OpenVerse Hackathon: 2nd Runner-Up',
     issuer: 'GDG IIIT Agartala',
     date: '48-Hour Sprint',
     metric: 'Top 3 / 50+ Teams',
@@ -622,7 +622,7 @@ export const CREDENTIALS: CredentialItem[] = [
       'Awarded 2nd Runner-Up out of 50+ competing teams for shipping a production-grade full-stack MVP within 48 hours.',
   },
   {
-    title: 'Smart India Hackathon — Ocean-Watch',
+    title: 'Smart India Hackathon: Ocean-Watch',
     issuer: 'Smart India Hackathon (SIH)',
     date: 'Sep 2025',
     metric: 'National Track Build',

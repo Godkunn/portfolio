@@ -3,11 +3,13 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+  root: 'web',
   base: '/portfolio/',
-  plugins: [react(), tailwindcss()],
   build: {
-    outDir: 'dist',
+    outDir: '..',
+    emptyOutDir: false,
     assetsDir: 'assets',
     sourcemap: false,
   },
+  plugins: [react(), tailwindcss()],
 })
